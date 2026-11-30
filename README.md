@@ -309,5 +309,5 @@ Proyek ini dikembangkan di bawah lisensi [MIT License](https://opensource.org/li
 ---
 
 <p align="center">
-  Dibuat dengan ❤️ untuk komunitas gamer oleh <strong><a href="https://github.com/SaktiArifDwiPutra">Sakti Arif Dwi Putra</a></strong>
+  Dibuat dengan ❤️ untuk komunitas gamer oleh <strong><a href="https://github.com/SaktiArifDwiPutra">Sakti Arif Dwi Putra & Khairul Faridz</a></strong>
 </p>
